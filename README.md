@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Pooja Saini 👋
 
-<!--
-**Poojasaini237/Poojasaini237** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE Student | Aspiring Agentic AI Engineer 🤖
 
-Here are some ideas to get you started:
+I'm on a journey to become an Agentic AI Engineer, starting with strong foundations in programming, problem-solving, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning by building projects, exploring AI technologies, and turning theory into practical skills.
+
+## 💻 Current Skills
+- Python
+- Java
+- C
+- SQL
+- Git & GitHub
+
+## 🚀 My Projects
+### Python Task Manager
+A Python-based task management application with JSON storage, CRUD operations, and task priority management.
+
+## 🧠 My Learning Journey
+- Programming & Problem Solving
+- Data Structures & Algorithms
+- Python Development
+- AI & Machine Learning Fundamentals
+- LLMs & AI Agents
+- Agentic AI Engineering
+
+## 🎯 My Vision
+To build intelligent AI agents that can reason, use tools, automate workflows, and solve real-world problems.
+
+## 🌱 Building My Future
+Learning step by step. Building consistently. Growing into an Agentic AI Engineer.
+
+---
+*This is the beginning of my journey.*
