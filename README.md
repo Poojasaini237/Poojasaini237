@@ -16,7 +16,7 @@ I'm learning by building projects, exploring AI technologies, and turning theory
 ## 🚀 My Projects
 ### Python Task Manager
 A Python-based task management application with JSON storage, CRUD operations, and task priority management.
-
+[View Project on GitHub](https://github.com/Poojasaini237/Python-Task-Manager)
 ## 🧠 My Learning Journey
 - Programming & Problem Solving
 - Data Structures & Algorithms
